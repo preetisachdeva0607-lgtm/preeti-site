@@ -73,12 +73,16 @@ export default function LMSPage() {
             <p className="text-sm font-semibold uppercase tracking-widest text-coral-300">Student Success Academy LMS</p>
             <h1 className="mt-3 max-w-3xl font-[family-name:var(--font-poppins)] text-4xl font-bold sm:text-5xl">Class 5 &amp; 6 learning materials</h1>
             <p className="mt-5 max-w-3xl text-lg text-navy-100">Chapter-wise notes and printable tests for learning at home or alongside live classes.</p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href="#class-5" className="rounded-full bg-white px-5 py-3 font-semibold text-navy-900 hover:bg-navy-50">View Class 5 packs</a>
+              <a href="#class-6" className="rounded-full border border-white px-5 py-3 font-semibold text-white hover:bg-white/10">View Class 6 packs</a>
+            </div>
           </div>
         </section>
 
         <section className="mx-auto max-w-6xl px-4 py-12 sm:py-16" aria-label="Available learning packs">
           {[5, 6].map((grade) => (
-            <div key={grade} className="mb-12 last:mb-0">
+            <div key={grade} id={`class-${grade}`} className="mb-12 scroll-mt-28 last:mb-0">
               <h2 className="mb-5 font-[family-name:var(--font-poppins)] text-2xl font-bold text-navy-900">Class {grade}</h2>
               <div className="grid gap-6 md:grid-cols-2">
               {packs.filter((pack) => pack.grade === grade).map((pack) => (
