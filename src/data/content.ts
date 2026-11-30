@@ -16,18 +16,19 @@ export const siteConfig = {
 };
 
 export const navLinks = [
-  { label: "Phonics Sounds", href: "#phonics" },
-  { label: "Academic Coaching", href: "#academic-coaching" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Awards", href: "#awards" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Wall of Fame", href: "#wall-of-fame" },
-  { label: "Books", href: "#books" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Blog", href: "#blog" },
-  { label: "Community", href: "#community" },
-  { label: "Contact", href: "#contact" },
+  { label: "LMS", href: "/lms/" },
+  { label: "Phonics Sounds", href: "/#phonics" },
+  { label: "Academic Coaching", href: "/#academic-coaching" },
+  { label: "About", href: "/#about" },
+  { label: "Services", href: "/#services" },
+  { label: "Awards", href: "/#awards" },
+  { label: "Gallery", href: "/#gallery" },
+  { label: "Wall of Fame", href: "/#wall-of-fame" },
+  { label: "Books", href: "/#books" },
+  { label: "Pricing", href: "/#pricing" },
+  { label: "Blog", href: "/#blog" },
+  { label: "Community", href: "/#community" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const heroBadges = [
