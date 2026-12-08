@@ -84,6 +84,12 @@ export const services = [
 
 export const awards = [
   {
+    title: "Preply Language Teaching Certificate",
+    org: "How to Teach a Language — Preply",
+    year: "2026",
+    image: "/images/preply-language-teaching-certificate-2026.jpg",
+  },
+  {
     title: "Certified Parenting Coach",
     org: "International Association of Counsellors",
     year: "2020",
