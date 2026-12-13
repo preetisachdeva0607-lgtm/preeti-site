@@ -11,17 +11,17 @@ export default function Book() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-coral-300">
-            Books by Preeti Sachdeva
+            Books & Activity Kits by Preeti Sachdeva
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl font-bold font-[family-name:var(--font-poppins)]">
-            Transformative Reading
+            Practical Learning Resources
           </h2>
           <p className="mt-4 text-navy-200 max-w-2xl mx-auto">
-            Practical guides written by Preeti Sachdeva to help teens navigate their minds and boost memory retention.
+            Practical books and guided activity kits designed to strengthen confidence, mindset, memory, and learning.
           </p>
         </div>
 
-        <div className="mt-12 grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div className="mt-12 grid md:grid-cols-2 xl:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {books.map((b, i) => (
             <motion.div
               key={b.title}

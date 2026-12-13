@@ -159,6 +159,20 @@ export const books = [
     cover: "/images/book-train-your-brain.svg",
     buyLabel: "Order via WhatsApp",
   },
+  {
+    title: "30 Days of Confidence Activities for Kids",
+    subtitle: "Printable Confidence-Building Activity Kit",
+    description:
+      "A 39-page guided workbook with 30 age-appropriate activities, drawing and reflection space, parent prompts, progress trackers, reminder cards, and a completion certificate.",
+    price: null,
+    currency: "INR",
+    publisher: "Student Success Academy",
+    amazonUrl:
+      "https://wa.me/918920038298?text=Hi%20Preeti%2C%20I'm%20interested%20in%20the%2030%20Days%20of%20Confidence%20Activities%20for%20Kids%20kit.%20Please%20share%20the%20purchase%20details.",
+    audience: "Children aged 6-10",
+    cover: null,
+    buyLabel: "Get the Kit via WhatsApp",
+  },
 ];
 
 // Keep backward compat for any component still referencing `book`
