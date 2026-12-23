@@ -56,7 +56,7 @@ export default function Phonics() {
             </div>
             <div className="mt-5 rounded-xl bg-orange-50 border border-orange-200 p-4">
               <p className="text-sm text-slate-600">Fees</p>
-              <p className="text-2xl font-bold text-orange-600">₹3,000 – ₹6,000 <span className="text-base font-semibold text-slate-600">per month</span></p>
+              <p className="text-2xl font-bold text-orange-600">₹3,000 – ₹6,000 per month</p>
             </div>
           </motion.div>
 

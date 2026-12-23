@@ -45,7 +45,7 @@ export default function AcademicCoaching() {
               </li>
               <li className="flex items-start">
                 <span className="text-green-500 mr-2">✓</span>
-                <span>Offline classes at {siteConfig.address}</span>
+                <span>{`Offline classes at ${siteConfig.address}`}</span>
               </li>
             </ul>
             <div className="mt-4 flex flex-wrap gap-2">
@@ -74,13 +74,13 @@ export default function AcademicCoaching() {
                 <p className="text-lg font-bold text-slate-900">Classes 1 to 5</p>
                 <p className="text-sm text-slate-600 mt-1">Subjects: All subjects</p>
                 <p className="text-xl font-bold text-orange-600 mt-1">4:00 PM – 5:00 PM IST</p>
-                <p className="text-lg font-bold text-teal-800 mt-1">₹4,000 per month <span className="text-sm font-medium text-slate-600">(6 days a week)</span></p>
+                <p className="text-lg font-bold text-teal-800 mt-1">₹4,000 per month (6 days a week)</p>
               </div>
               <div className="bg-white/70 rounded-xl p-4">
                 <p className="text-lg font-bold text-slate-900">Classes 6 to 8</p>
                 <p className="text-sm text-slate-600 mt-1">Subjects: Maths, Science, English, Social Science</p>
                 <p className="text-xl font-bold text-orange-600 mt-1">7:00 PM – 8:00 PM IST</p>
-                <p className="text-lg font-bold text-teal-800 mt-1">₹7,000 per month <span className="text-sm font-medium text-slate-600">(6 days a week)</span></p>
+                <p className="text-lg font-bold text-teal-800 mt-1">₹7,000 per month (6 days a week)</p>
               </div>
               <div>
                 <p className="text-sm text-slate-600">Class Days</p>

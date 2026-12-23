@@ -14,7 +14,6 @@ import Media from "@/components/Media";
 import Testimonials from "@/components/Testimonials";
 import Gallery from "@/components/Gallery";
 import WallOfFame from "@/components/WallOfFame";
-import Blog from "@/components/Blog";
 import Community from "@/components/Community";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -37,7 +36,6 @@ export default function Home() {
       <Testimonials />
       <Gallery />
       <WallOfFame />
-      <Blog />
       <Community />
       <Contact />
       <Footer />

@@ -77,7 +77,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 pt-8 border-t border-navy-800 text-center text-sm text-slate-500">
-          &copy; {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+          {`© ${new Date().getFullYear()} ${siteConfig.name}. All rights reserved.`}
         </div>
       </div>
     </footer>

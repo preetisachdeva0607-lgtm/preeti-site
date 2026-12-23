@@ -21,7 +21,7 @@ export default function GoogleReviews() {
               </svg>
             ))}
           </div>
-          <span className="font-semibold">{siteConfig.googleRating}</span>
+          <span className="font-semibold">{`${siteConfig.googleRating}/5`}</span>
           <span className="text-sm">Google Rating</span>
           <span className="text-sm text-coral-500 group-hover:underline">
             Read our Google reviews →

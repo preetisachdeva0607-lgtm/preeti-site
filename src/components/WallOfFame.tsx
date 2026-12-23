@@ -56,7 +56,7 @@ export default function WallOfFame() {
                 <h3 className="mt-3 font-semibold text-slate-900">
                   {student.name}
                 </h3>
-                <p className="text-sm text-slate-500">Age {student.age}</p>
+                <p className="text-sm text-slate-500">{`Age ${student.age}`}</p>
                 <span
                   className={`mt-2 inline-block text-xs font-medium ${colors.text} ${colors.bg} px-3 py-1 rounded-full`}
                 >

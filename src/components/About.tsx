@@ -3,13 +3,13 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Heart, Award, Users, Star } from "lucide-react";
-import { aboutText } from "@/data/content";
+import { aboutText, siteConfig } from "@/data/content";
 
 const highlights = [
   { Icon: Heart, text: "Passionate Educator" },
   { Icon: Award, text: "50+ Certifications" },
   { Icon: Users, text: "1000+ Families" },
-  { Icon: Star, text: "5/5 Google Rating" },
+  { Icon: Star, text: `${siteConfig.googleRating}/5 Google Rating` },
 ];
 
 export default function About() {

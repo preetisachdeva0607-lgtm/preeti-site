@@ -14,7 +14,7 @@ const badges = [
 
 export default function Hero() {
   return (
-    <section className="hero-gradient relative min-h-screen flex items-center overflow-hidden">
+    <section className="hero-gradient relative md:min-h-screen flex items-center overflow-hidden">
       {/* Floating shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-20 -right-20 w-96 h-96 rounded-full bg-navy-400/10 blur-3xl" />
@@ -22,7 +22,7 @@ export default function Hero() {
         <div className="absolute top-1/2 right-1/4 w-64 h-64 rounded-full bg-coral-400/5 blur-2xl" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-32">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 pb-24 md:py-32">
         <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-20">
           {/* Text */}
           <motion.div
@@ -105,8 +105,8 @@ export default function Hero() {
                 <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-navy-900/30 to-transparent" />
               </div>
               {/* Decorative elements */}
-              <div className="absolute -bottom-4 -right-4 w-full h-full rounded-2xl border-2 border-coral-500/20 -z-10" />
-              <div className="absolute -top-3 -left-3 w-16 h-16 rounded-xl bg-coral-500/20 blur-sm" />
+              <div className="hidden md:block absolute -bottom-4 -right-4 w-full h-full rounded-2xl border-2 border-coral-500/20 -z-10" />
+              <div className="hidden md:block absolute -top-3 -left-3 w-16 h-16 rounded-xl bg-coral-500/20 blur-sm" />
             </div>
           </motion.div>
         </div>

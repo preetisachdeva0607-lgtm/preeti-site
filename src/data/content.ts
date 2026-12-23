@@ -47,7 +47,6 @@ export const navLinks = [
   { label: "Wall of Fame", href: "/#wall-of-fame" },
   { label: "Books", href: "/#books" },
   { label: "Pricing", href: "/#pricing" },
-  { label: "Blog", href: "/#blog" },
   { label: "Community", href: "/#community" },
   { label: "Contact", href: "/#contact" },
 ];
