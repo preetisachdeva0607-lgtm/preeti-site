@@ -3,8 +3,10 @@ export const siteConfig = {
   tagline: "Empower • Educate • Evolve",
   phone: "+918920038298",
   email: "studentsuccessacademy@gmail.com",
-  address: "Senior Citizen Society, Greater Noida, Uttar Pradesh, India",
-  hours: "Monday - Saturday, 9:00 AM - 7:00 PM",
+  address: "N-76, Senior Citizen Society, in front of Yatharth Hospital, Greater Noida, Uttar Pradesh",
+  mapUrl: "https://www.google.com/maps?cid=1863905914758979068",
+  hours: "Monday - Saturday, 9:00 AM - 8:00 PM",
+  googleRating: "4.9",
   social: {
     linkedin: "https://linkedin.com/in/preeti-sachdeva-13435815b",
     facebook: "https://facebook.com/profile.php?id=100069835637863",
@@ -13,6 +15,25 @@ export const siteConfig = {
   whatsapp: "https://wa.me/918920038298",
   googleReviews: "https://www.google.com/maps?cid=1863905914758979068",
   googleWriteReview: "https://search.google.com/local/writereview?placeid=ChIJr4cy4FnBDDkR_F31143s3Rk",
+};
+
+// Pre-filled WhatsApp messages (approved by Preeti, 23 Dec 2026)
+export const waLink = (text: string) =>
+  `https://wa.me/918920038298?text=${encodeURIComponent(text)}`;
+
+export const waMessages = {
+  bookSession:
+    "Hello Student Success Academy, I would like to book a session. My child's age/class is ___. Please share the next steps.",
+  consultation:
+    "Hello, I would like a free 15-minute consultation. My child's age/class is ___. My main concern is ___.",
+  phonicsTrial:
+    "Hello, I would like to book a free Phonics trial. My child's age is ___. Preferred day/time: ___.",
+  coachingSeats:
+    "Hello, please share fees and seat availability for Class ___. We prefer online/offline.",
+  cogniprint: (ages: string) =>
+    `Hello, I am interested in the CogniPrint plan for ages ${ages}. Please share the next steps.`,
+  book: (title: string) =>
+    `Hello, I would like to order '${title}'. Please share price, payment and delivery details.`,
 };
 
 export const navLinks = [
@@ -43,7 +64,7 @@ export const stats = [
   { value: 1000, suffix: "+", label: "Lives Transformed" },
   { value: 50, suffix: "+", label: "Certifications & Awards" },
   { value: 100, suffix: "%", label: "Satisfaction Rate" },
-  { value: 4.9, suffix: "/5", label: "Google Rating" },
+  { value: 4.9, suffix: "/5", label: "Google Rating" }, // keep in sync with siteConfig.googleRating
 ];
 
 export const aboutText = {
@@ -151,10 +172,10 @@ export const books = [
     subtitle: "Memory Enhancement",
     description:
       "Practical exercises and proven strategies to boost retention, focus, and recall speed for students tackling demanding curriculums. Unlock your brain's true potential.",
-    price: null,
+    price: "699",
     currency: "INR",
     publisher: null,
-    amazonUrl: "https://wa.me/918920038298?text=Hi%20Preeti%2C%20I'm%20interested%20in%20ordering%20Train%20Your%20Brain%20book",
+    amazonUrl: waLink(waMessages.book("Train Your Brain")),
     audience: "Students",
     cover: "/images/book-train-your-brain.svg",
     buyLabel: "Order via WhatsApp",
@@ -167,8 +188,7 @@ export const books = [
     price: "99",
     currency: "INR",
     publisher: "Student Success Academy",
-    amazonUrl:
-      "https://wa.me/918920038298?text=Hi%20Preeti%2C%20I'm%20interested%20in%20buying%20the%2030%20Days%20of%20Confidence%20Activities%20for%20Kids%20kit%20for%20Rs%2099.%20Please%20share%20the%20payment%20details.",
+    amazonUrl: waLink(waMessages.book("30 Days of Confidence Activities for Kids")),
     audience: "Children aged 6-10",
     cover: null,
     buyLabel: "Buy via WhatsApp",
@@ -233,7 +253,7 @@ export const testimonials = [
   },
   {
     name: "Jagruti Gouda",
-    text: "It's best services here with Students Succes Academy",
+    text: "It's best services here with Student Success Academy",
     rating: 5,
   },
   {

@@ -19,30 +19,29 @@ export default function Book() {
           <p className="mt-4 text-navy-200 max-w-2xl mx-auto">
             Practical books and guided activity kits designed to strengthen confidence, mindset, memory, and learning.
           </p>
+          <p className="mt-3 text-sm text-coral-200 max-w-2xl mx-auto">
+            Order on WhatsApp: message us, pay by UPI or bank transfer, and we will confirm delivery/pickup details.
+          </p>
         </div>
 
         <div className="mt-12 grid md:grid-cols-2 xl:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {books.map((b, i) => (
+          {books.map((b) => (
             <motion.div
               key={b.title}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: i * 0.15 }}
+              initial={false}
               className="flex flex-col rounded-2xl bg-white/5 border border-white/10 overflow-hidden hover:bg-white/10 transition-colors"
             >
               {/* Cover image */}
-              <div className="aspect-[4/3] relative overflow-hidden bg-navy-800">
+              <div className="aspect-[4/3] relative overflow-hidden bg-white">
                 {b.cover ? (
                   <>
                     <Image
                       src={b.cover}
                       alt={b.title}
                       fill
-                      className="object-cover object-top"
+                      className="object-contain"
                       sizes="(max-width: 768px) 100vw, 50vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-navy-900/70 via-transparent to-transparent" />
                   </>
                 ) : (
                   <div className="w-full h-full bg-gradient-to-br from-coral-500 to-navy-700 flex flex-col items-center justify-center p-8 text-center">

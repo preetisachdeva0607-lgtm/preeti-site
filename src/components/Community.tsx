@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { MessageCircle, Users, Video, BookOpen, Heart } from "lucide-react";
-import { communityBenefits, siteConfig } from "@/data/content";
+import { communityBenefits, siteConfig, waLink, waMessages } from "@/data/content";
 
 const benefitIcons = [BookOpen, Video, Users, Heart];
 
@@ -12,7 +12,7 @@ export default function Community() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
@@ -37,7 +37,7 @@ export default function Community() {
             return (
               <motion.div
                 key={benefit}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.1 }}
@@ -51,20 +51,20 @@ export default function Community() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-10 text-center"
         >
           <a
-            href={siteConfig.whatsapp}
+            href={waLink(waMessages.bookSession)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 font-semibold text-green-700 hover:bg-green-50 transition-colors shadow-lg"
           >
             <MessageCircle size={18} />
-            Join WhatsApp Community
+            Message Us on WhatsApp
           </a>
         </motion.div>
       {/* Instagram Follow Button */}

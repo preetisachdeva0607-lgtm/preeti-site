@@ -40,7 +40,7 @@ export default function Gallery() {
           {galleryItems.map((item, i) => (
             <motion.div
               key={item.src}
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 1, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.06 }}

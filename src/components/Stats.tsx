@@ -6,7 +6,7 @@ import { stats } from "@/data/content";
 function StatCard({ value, suffix, label, index }: { value: number; suffix: string; label: string; index: number }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 1, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.1 }}

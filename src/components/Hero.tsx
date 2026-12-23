@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { GraduationCap, Brain, BookOpen, Lightbulb } from "lucide-react";
-import { siteConfig } from "@/data/content";
+import { siteConfig, waLink, waMessages } from "@/data/content";
 
 const badges = [
   { Icon: GraduationCap, label: "Parenting Coach" },
@@ -26,42 +26,37 @@ export default function Hero() {
         <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-20">
           {/* Text */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
+            initial={false}
             className="flex-1 text-center md:text-left"
           >
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white font-[family-name:var(--font-poppins)] leading-tight tracking-tight">
               Preeti Sachdeva
             </h1>
-            <p className="mt-4 text-xl sm:text-2xl text-navy-200 font-light">
+            <p className="mt-4 text-xl sm:text-2xl text-white/90 font-light">
               {siteConfig.tagline}
             </p>
-            <p className="mt-4 text-lg text-navy-300/90 max-w-xl">
+            <p className="mt-4 text-lg text-white/85 max-w-xl">
               Certified Parenting Coach, CogniPrint Analyst, Educator & NLP Coach
               with 15+ years of experience
             </p>
 
             {/* Badges */}
             <div className="mt-8 flex flex-wrap justify-center md:justify-start gap-3">
-              {badges.map(({ Icon, label }, i) => (
-                <motion.span
+              {badges.map(({ Icon, label }) => (
+                <span
                   key={label}
-                  initial={{ opacity: 0, scale: 0.8 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.5, delay: 0.3 + i * 0.1 }}
-                  className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm text-white backdrop-blur-sm border border-white/15"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-navy-900 shadow-md"
                 >
-                  <Icon size={16} />
+                  <Icon size={16} className="text-coral-500" />
                   {label}
-                </motion.span>
+                </span>
               ))}
             </div>
 
             {/* CTAs */}
             <div className="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
               <a
-                href={siteConfig.whatsapp}
+                href={waLink(waMessages.bookSession)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full bg-coral-500 px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-coral-500/30 hover:bg-coral-600 hover:shadow-coral-500/40 transition-all"
@@ -69,16 +64,22 @@ export default function Hero() {
                 Book a Session
               </a>
               <a
-                href={siteConfig.whatsapp}
+                href={waLink(waMessages.consultation)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border-2 border-white/30 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-all"
+                className="rounded-full border-2 border-white/60 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-all"
               >
                 Free 15-min Consultation
               </a>
               <a
+                href="#enquiry"
+                className="rounded-full bg-white px-8 py-3.5 text-base font-semibold text-navy-900 hover:bg-navy-50 transition-all"
+              >
+                Send an Enquiry
+              </a>
+              <a
                 href="#books"
-                className="rounded-full border-2 border-white/30 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-all"
+                className="rounded-full border-2 border-white/60 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-all"
               >
                 My Books &rarr;
               </a>
@@ -87,9 +88,7 @@ export default function Hero() {
 
           {/* Large Photo - Split layout */}
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
+            initial={false}
             className="flex-shrink-0 w-full max-w-xs md:max-w-sm lg:max-w-md"
           >
             <div className="relative">
@@ -103,7 +102,7 @@ export default function Hero() {
                   priority
                 />
                 {/* Bottom gradient to blend into page */}
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-900/40 via-transparent to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-navy-900/30 to-transparent" />
               </div>
               {/* Decorative elements */}
               <div className="absolute -bottom-4 -right-4 w-full h-full rounded-2xl border-2 border-coral-500/20 -z-10" />

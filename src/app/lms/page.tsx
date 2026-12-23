@@ -71,6 +71,7 @@ export default function LMSPage() {
         <section className="hero-gradient px-4 pb-16 pt-32 text-white sm:pb-20">
           <div className="mx-auto max-w-6xl">
             <p className="text-sm font-semibold uppercase tracking-widest text-coral-300">Student Success Academy LMS</p>
+            <p className="mt-4 inline-block rounded-xl bg-white/15 px-4 py-3 text-base font-medium text-white">Learning materials for enrolled Student Success Academy students. New parents: <a href={`${siteConfig.whatsapp}?text=${encodeURIComponent("Hello, I would like to join a batch at Student Success Academy and get LMS access. My child's age/class is ___.")}`} target="_blank" rel="noopener noreferrer" className="font-bold underline">message us on WhatsApp</a> to join a batch and get access.</p>
             <h1 className="mt-3 max-w-3xl font-[family-name:var(--font-poppins)] text-4xl font-bold sm:text-5xl">Class 5 &amp; 6 learning materials</h1>
             <p className="mt-5 max-w-3xl text-lg text-navy-100">Chapter-wise notes and printable tests for learning at home or alongside live classes.</p>
             <div className="mt-7 flex flex-wrap gap-3">

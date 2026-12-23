@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { waLink, waMessages } from "@/data/content";
 
 export default function Phonics() {
   return (
@@ -14,11 +15,14 @@ export default function Phonics() {
             🔤 Phonics Sounds Course for Children
           </h2>
           <p className="mt-4 text-lg text-slate-600">A playful one-year programme for children aged 3–9</p>
+          <p className="mt-3 text-slate-600 max-w-3xl mx-auto">
+            Build strong reading foundations: sound awareness, rhyme, oral blending, letter sounds, digraphs, vowel teams, word building, spelling and decodable reading.
+          </p>
         </div>
 
         <div className="mt-12 grid md:grid-cols-2 gap-8">
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
@@ -47,11 +51,17 @@ export default function Phonics() {
               <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold">Ages 3–9</span>
               <span className="bg-teal-100 text-teal-800 px-3 py-1 rounded-full text-sm font-semibold">1 year</span>
               <span className="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm font-semibold">3 days a week</span>
+              <span className="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-semibold">Online &amp; Offline</span>
+              <span className="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm font-semibold">Max 6 students per batch</span>
+            </div>
+            <div className="mt-5 rounded-xl bg-orange-50 border border-orange-200 p-4">
+              <p className="text-sm text-slate-600">Fees</p>
+              <p className="text-2xl font-bold text-orange-600">₹3,000 – ₹6,000 <span className="text-base font-semibold text-slate-600">per month</span></p>
             </div>
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
@@ -69,15 +79,21 @@ export default function Phonics() {
               </div>
               <div className="pt-4 border-t border-teal-200">
                 <p className="text-sm text-slate-600 mb-2">For ages 3–5, the class may run for 45 minutes.</p>
-                <p className="text-sm text-slate-600 mb-4">Sunday trial, demo and makeup classes are available.</p>
-                <a
-                  href="https://wa.me/918920038298?text=Hi%20Preeti!%20I'm%20interested%20in%20the%20one-year%20Phonics%20Sounds%20Course%20for%20children%20aged%203-9.%20Please%20share%20the%20Tuesday%2C%20Thursday%20and%20Saturday%203-4%20PM%20IST%20batch%20details."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block bg-teal-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-teal-700 transition-colors"
-                >
-                  💬 Enquire / Book a Trial
-                </a>
+                <p className="text-sm text-slate-600 mb-2">Mode: online and offline. Batch size: maximum 6 students per batch.</p>
+                <p className="text-sm font-semibold text-teal-800 mb-4">Free trial: Sunday demo class. Message us to book your child&apos;s place. We confirm your trial on WhatsApp within an hour.</p>
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href={waLink(waMessages.phonicsTrial)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block bg-teal-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-teal-700 transition-colors"
+                  >
+                    💬 Book a Free Phonics Trial on WhatsApp
+                  </a>
+                  <a href="#enquiry" className="inline-block border-2 border-teal-600 text-teal-700 px-6 py-3 rounded-full font-semibold hover:bg-teal-50 transition-colors">
+                    Send an Enquiry
+                  </a>
+                </div>
               </div>
             </div>
           </motion.div>

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Calendar } from "lucide-react";
+import { Calendar } from "lucide-react";
 import { blogPosts } from "@/data/content";
 
 export default function Blog() {
@@ -22,7 +22,7 @@ export default function Blog() {
           {blogPosts.map((post, i) => (
             <motion.article
               key={post.title}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
@@ -57,9 +57,6 @@ export default function Blog() {
                 <p className="mt-2 text-sm text-slate-600 leading-relaxed">
                   {post.excerpt}
                 </p>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-coral-500 group-hover:gap-2 transition-all">
-                  Read More <ArrowRight size={14} />
-                </span>
               </div>
             </motion.article>
           ))}

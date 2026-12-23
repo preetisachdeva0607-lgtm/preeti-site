@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
-import { pricing, siteConfig } from "@/data/content";
+import { pricing, waLink, waMessages } from "@/data/content";
 
 export default function Pricing() {
   return (
@@ -24,7 +24,7 @@ export default function Pricing() {
           {pricing.map((plan, i) => (
             <motion.div
               key={plan.ageRange}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
@@ -75,7 +75,7 @@ export default function Pricing() {
                 ))}
               </ul>
               <a
-                href={siteConfig.whatsapp}
+                href={waLink(waMessages.cogniprint(plan.ageRange.replace("Ages ", "").replace("-", "–")))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`mt-6 block text-center rounded-full py-2.5 text-sm font-semibold transition-colors ${
@@ -92,7 +92,7 @@ export default function Pricing() {
       {/* Free consultation banner */}
         <div className="mt-8 text-center">
           <a
-            href={siteConfig.whatsapp}
+            href={waLink(waMessages.consultation)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-coral-100 px-6 py-3 text-sm font-semibold text-coral-700 hover:bg-coral-200 transition-colors"

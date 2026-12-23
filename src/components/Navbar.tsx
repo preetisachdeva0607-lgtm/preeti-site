@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { navLinks, siteConfig } from "@/data/content";
+import { navLinks, siteConfig, waLink, waMessages } from "@/data/content";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -81,7 +81,7 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href={siteConfig.whatsapp}
+              href={waLink(waMessages.bookSession)}
               target="_blank"
               rel="noopener noreferrer"
               className="block mt-2 text-center rounded-full bg-coral-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-coral-600 transition-colors"
