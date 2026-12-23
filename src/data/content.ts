@@ -4,6 +4,7 @@ export const siteConfig = {
   phone: "+918920038298",
   email: "studentsuccessacademy@gmail.com",
   address: "N-76, Senior Citizen Society, in front of Yatharth Hospital, Greater Noida, Uttar Pradesh",
+  displayAddress: "N\u201176, Senior Citizen Society, in front of Yatharth Hospital, Greater Noida, Uttar Pradesh",
   mapUrl: "https://www.google.com/maps?cid=1863905914758979068",
   hours: "Monday - Saturday, 9:00 AM - 8:00 PM",
   googleRating: "4.9",

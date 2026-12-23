@@ -8,7 +8,7 @@ import { siteConfig, waLink, waMessages } from "@/data/content";
 const contactInfo = [
   { Icon: Phone, label: "Phone", value: siteConfig.phone, href: `tel:${siteConfig.phone}` },
   { Icon: Mail, label: "Email", value: siteConfig.email, href: `mailto:${siteConfig.email}` },
-  { Icon: MapPin, label: "Address (open in Google Maps)", value: siteConfig.address, href: siteConfig.mapUrl },
+  { Icon: MapPin, label: "Address (open in Google Maps)", value: siteConfig.displayAddress, href: siteConfig.mapUrl },
   { Icon: Clock, label: "Hours", value: siteConfig.hours, href: undefined },
 ];
 

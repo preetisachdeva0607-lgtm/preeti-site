@@ -22,7 +22,7 @@ export default function Hero() {
         <div className="absolute top-1/2 right-1/4 w-64 h-64 rounded-full bg-coral-400/5 blur-2xl" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 pb-24 md:py-32">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-28 pb-12 md:py-32">
         <div className="flex flex-col md:flex-row items-center gap-10 lg:gap-20">
           {/* Text */}
           <motion.div
@@ -92,17 +92,15 @@ export default function Hero() {
             className="flex-shrink-0 w-full max-w-xs md:max-w-sm lg:max-w-md"
           >
             <div className="relative">
-              <div className="aspect-[3/4] rounded-2xl overflow-hidden border border-white/10 relative">
+              <div className="rounded-2xl overflow-hidden border border-white/10 relative bg-white">
                 <Image
                   src="/images/hero-preeti.jpg"
                   alt="Preeti Sachdeva - Parenting Coach & CogniPrint Analyst"
-                  width={400}
-                  height={533}
-                  className="w-full h-full object-cover object-top"
+                  width={405}
+                  height={720}
+                  className="block w-full h-auto"
                   priority
                 />
-                {/* Bottom gradient to blend into page */}
-                <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-navy-900/30 to-transparent" />
               </div>
               {/* Decorative elements */}
               <div className="hidden md:block absolute -bottom-4 -right-4 w-full h-full rounded-2xl border-2 border-coral-500/20 -z-10" />

@@ -45,7 +45,7 @@ export default function AcademicCoaching() {
               </li>
               <li className="flex items-start">
                 <span className="text-green-500 mr-2">✓</span>
-                <span>{`Offline classes at ${siteConfig.address}`}</span>
+                <span>{`Offline classes at ${siteConfig.displayAddress}`}</span>
               </li>
             </ul>
             <div className="mt-4 flex flex-wrap gap-2">
